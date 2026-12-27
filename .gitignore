@@ -1,0 +1,12 @@
+target/
+data/
+node_modules/
+src/main/resources/static/
+*.jar
+*.log
+.env*
+.idea/
+.vscode/
+*.pem
+*.key
+.DS_Store
